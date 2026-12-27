@@ -18,6 +18,7 @@ on:
         options:
           - infra
           - platform
+          - vms
       run-type:
         description: 'plan, apply, or destroy'
         required: true
