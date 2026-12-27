@@ -18,6 +18,7 @@ unit "cluster" {
         size  = "small"
         count = 1
         macs  = ["6e:c4:c8:60:2c:7b"]
+        vmids = [100]
       },
     ]
   }
